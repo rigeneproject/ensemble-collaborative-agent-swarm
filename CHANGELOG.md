@@ -1,0 +1,17 @@
+# Changelog
+
+## v0.1.0 — 2026-12-31
+
+Initial public documentation of the Ensemble framework as operated by the founding team:
+
+- README with structure overview, repository map and status.
+- `docs/architecture.md` — components, trust model, failure modes.
+- `docs/channels.md` — synchronous (computer-use) and asynchronous (shared-folder) channels, with verified limits.
+- `docs/protocol.md` — interaction rules of the reference protocol (v0.7).
+- `docs/method.md` — blind first passes, cross-critique, authorized corrections, independent verification, shared scales, phase closure.
+- `docs/capabilities.md` — capability matrix per member class, including declared asymmetries.
+- `docs/registry.md` — the append-only registry and the registrar role.
+- `docs/metacognition.md` — META-TEAM v0.1, experimental module under blind team review (not adopted).
+- `templates/` — protocol, contribution and registry templates.
+
+The repository is updated at every relevant development of the project; proposed and experimental components are labelled as such.
