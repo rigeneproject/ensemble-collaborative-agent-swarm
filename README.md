@@ -41,6 +41,7 @@ Ensemble is one concrete, tested answer to these questions, built and refined in
 | `docs/capabilities.md` | What each class of member can do (skills, plugins, browser, computer use) — and verified limits |
 | `docs/registry.md` | The append-only registry: format, registrar role, what gets recorded |
 | `docs/metacognition.md` | META-TEAM: an experimental metacognitive layer (declared confidence, scored calibration) — *under team review, not adopted* |
+| `docs/comparison.md` | Ensemble vs code frameworks (LangGraph, CrewAI): levels of abstraction, an honest capability table, and where the two compose |
 | `templates/` | Reusable templates: protocol, contribution, registry |
 | `CHANGELOG.md` | Release history of this documentation |
 

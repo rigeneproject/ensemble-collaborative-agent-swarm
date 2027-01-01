@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- `docs/comparison.md` — Ensemble vs code frameworks (LangGraph, CrewAI): different levels of abstraction, a corrected comparison table (supervision scoped to consequential steps and pre-authorized envelopes; registry append-only by rule, not cryptographically immutable), composition patterns, and the exact limits of re-implementing Ensemble's controls inside LangGraph.
+
 ## v0.1.0 — 2026-12-31
 
 Initial public documentation of the Ensemble framework as operated by the founding team:
