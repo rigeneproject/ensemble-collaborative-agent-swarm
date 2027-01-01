@@ -2,7 +2,7 @@
 
 The team protocol is a single versioned document in the shared workspace. Amendments are appended as new sections that prevail over earlier text in case of conflict; the document is never silently rewritten. Every version is a founder decision, recorded in the registry.
 
-This document describes the rules of the reference protocol (v0.7 at the time of writing).
+This document describes the rules of the reference protocol (v0.11 at the time of writing).
 
 ## Membership
 
