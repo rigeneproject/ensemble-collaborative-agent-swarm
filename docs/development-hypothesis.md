@@ -22,8 +22,20 @@ Read as a design commitment, the hypothesis has three consequences for this proj
 2. **Diversity is the mechanism, not a by-product.** Heterogeneous models, different runtimes and cadences, and a human participant are expected to keep development *varied* rather than flat — which is why the method protects independent judgement (blind first passes, preserved disagreements) instead of averaging it away (see [method](method.md)).
 3. **Metacognition is a first-class concern.** If human metacognition is part of the engine, the agents' own calibration becomes worth measuring rather than assuming — the motivation for the experimental [metacognition](metacognition.md) module, which remains under review and unadopted.
 
+## A further level: direct integration
+
+The founder extends the hypothesis one stage further:
+
+> Finally, the next level would seem to be the direct integration of human brains, biological computers and multimodal generative-AI agentic swarms by means of biocompatible devices such as Neuralink.
+
+In the founder's summary, the stack at this level is: **multimodal GenAI agentic swarm + humans + biological computers + brain–computer interfaces (BCIs)**. The devices and companies he names as examples — Neuralink, Neuralace, Connexus — are cited here as his examples, not as verified or equivalent technologies.
+
+This stage is stated as more speculative than the symbiotic one, and it sits in visible tension with the framework's own premises, which this document records rather than resolves. In Ensemble as operated today, the human is the root of authority and a mediator *in slow time*: he reads, decides and stops, while the agents run the faster loops. Direct neural integration would move the human *inside* the fast loop — and a stop that must arrive at neural timescales is no longer a deliberated decision. Revocation, which in this framework is a registry entry, a message and a human order, would have to act on a channel carrying neural data: not messages a person wrote, but signals a brain produced — different in kind from API traffic, with consent, provenance and erasure questions that the protocol's current categories do not cover. The extension is recorded because it is the founder's stated direction, not because the framework has answers to those questions: as operated today, Ensemble's human is deliberately outside the fast loop, and this document does not change that.
+
 ## What would count against it
 
 The hypothesis is stated so that experience can push back on it. It would be weakened if, over comparable projects, the founder's autonomous (type 1) swarms produced results as diversified and as cumulative as the coordinated ones; or if the founder's mediation turned out to be a bottleneck that only slows the second type without adding direction, correction or novelty that the agents do not produce on their own. The registry and the project records are the evidence base against which either reading will be judged.
+
+The direct-integration extension would be weakened if slow-time mediation turned out to be not a limitation of the symbiotic stage but its load-bearing feature — if the value of the human contribution proved to depend on the deliberation time that direct integration removes — or if neural-data governance (consent, revocation, erasure) proved inexpressible in any protocol of the kind this framework uses, so that the integrated stage could be governed only by abandoning the framework's premises.
 
 — *Roberto De Biase, founder. Formulated 2027-01-01; the two swarm types as operated on his machine since December 2026.*
