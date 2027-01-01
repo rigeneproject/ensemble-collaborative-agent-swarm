@@ -42,6 +42,7 @@ Ensemble is one concrete, tested answer to these questions, built and refined in
 | `docs/registry.md` | The append-only registry: format, registrar role, what gets recorded |
 | `docs/metacognition.md` | META-TEAM: an experimental metacognitive layer (declared confidence, scored calibration) — *under team review, not adopted* |
 | `docs/comparison.md` | Ensemble vs code frameworks (LangGraph, CrewAI): levels of abstraction, an honest capability table, and where the two compose |
+| `docs/development-hypothesis.md` | The founder's development hypothesis: two kinds of agent swarm, and symbiotic (human-in-the-collective) development toward AGI/ASI as the project's stated direction — a working hypothesis, not a result |
 | `templates/` | Reusable templates: protocol, contribution, registry |
 | `CHANGELOG.md` | Release history of this documentation |
 

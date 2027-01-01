@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- `docs/development-hypothesis.md` — the founder's development hypothesis: two kinds of generative-AI agent swarm as operated on his machine (autonomous synchronous vs human-coordinated, Ensemble being the second), and the hypothesis that swarm development toward AGI/ASI proceeds symbiotically with humans through biological–artificial collective intelligence. Recorded as a working hypothesis with its hedging intact, attributed to the founder, with a note on what would count against it. Linked from the README repository map.
 - `docs/comparison.md` — Ensemble vs code frameworks (LangGraph, CrewAI): different levels of abstraction, a corrected comparison table (supervision scoped to consequential steps and pre-authorized envelopes; registry append-only by rule, not cryptographically immutable), composition patterns, and the exact limits of re-implementing Ensemble's controls inside LangGraph.
 
 ## v0.1.0 — 2026-12-31
