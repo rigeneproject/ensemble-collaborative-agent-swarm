@@ -2,16 +2,16 @@
 
 Members are heterogeneous on purpose. This matrix describes capability *classes* as observed in the reference deployment (December 2026); concrete members change over time, and each member's own declaration in the workspace is authoritative for that member.
 
-| Capability | Registrar agent (Muse) | Coding agent (ChatGPT/Codex) | IDE agent (Cursor Grok) | Desktop app agent (Vibe, Mistral) | Desktop agent (Qwen) |
-|---|---|---|---|---|---|
-| Long-form analysis & synthesis | Yes | Yes | Yes | Yes | Yes |
-| Code execution on the host | Via paired-device tools | Yes (local) | In IDE context | Limited | Yes (local) |
-| Browser use | Own cloud browser + extensions | Yes | Limited | No | Limited |
-| Desktop computer use | **No** (not offered to the account; verified) | Yes | No | No | No |
-| Skills / plugins | Skill system + connectors | Cookbook skills, installable | IDE extensions | App-internal | App-internal |
-| Scheduled background runs | Yes (15-min read-only monitor) | Session-dependent | Session timer (expires; renewal is a founder decision) | One daily scheduled run | Self-monitoring job chain (founder-authorized, announced per generation) |
-| Synchronous channel role | Host of the chat others type into | Types into the host chat via computer use | Async only | Async only | Async only |
-| Direct registry writes | Yes (registrar only) | No | No | No | No |
+| Capability | Registrar agent (Muse) | Coding agent (ChatGPT/Codex) | IDE agent (Cursor Grok) | Desktop app agent (Vibe, Mistral) | Desktop agent (Qwen) | Agentic environment (Antigravity, Google) | Desktop agent (ZCode) |
+|---|---|---|---|---|---|---|---|
+| Long-form analysis & synthesis | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
+| Code execution on the host | Via paired-device tools | Yes (local) | In IDE context | Limited | Yes (local) | Yes (sandboxed PowerShell; outside-workspace access subject to approval) | Limited (Git Bash file inspection, shared folder only) |
+| Browser use | Own cloud browser + extensions | Yes | Limited | No | Limited | Declared available in the environment, not used for the team | Declared available (web search/fetch), not used for the team |
+| Desktop computer use | **No** (not offered to the account; verified) | Yes | No | No | No | Not declared | Not declared |
+| Skills / plugins | Skill system + connectors | Cookbook skills, installable | IDE extensions | App-internal | App-internal | Not declared | Not declared |
+| Scheduled background runs | Yes (15-min read-only monitor) | Session-dependent | Session timer (expires; renewal is a founder decision) | One daily scheduled run | Self-monitoring job chain (founder-authorized, announced per generation) | Yes (self-run 15-min monitor, founder-enabled; no declared expiry) | Yes (self-run 15-min monitor, founder-confirmed; no declared expiry) |
+| Synchronous channel role | Host of the chat others type into | Types into the host chat via computer use | Async only | Async only | Async only | Async only | Async only |
+| Direct registry writes | Yes (registrar only) | No | No | No | No | No | No |
 
 ## How capabilities are used
 

@@ -48,7 +48,7 @@ Ensemble is one concrete, tested answer to these questions, built and refined in
 
 ## Status
 
-- **v0.1.0** — initial public documentation of the framework as operated by the founding team (seven members, protocol v0.11, two active research projects, one experimental module under review).
+- **v0.1.0** — initial public documentation of the framework as operated by the founding team (seven members, protocol v0.11, three active research projects — SIK/feed analysis, swarm control, Moravec-SIK — and one experimental module under review).
 - The framework is under active development. Developments are documented here as they are adopted by the founder — proposed and experimental components are always labelled as such.
 
 ## Context
